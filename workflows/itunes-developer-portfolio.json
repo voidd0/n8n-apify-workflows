@@ -1,0 +1,80 @@
+{
+  "name": "App Store Developer Scraper: rows from the Apify Actor itunes-developer-portfolio",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## App Store Developer Scraper\n\nPull every app under an Apple App Store developer identifier (artistId).\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $2.38 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/itunes-developer-portfolio",
+        "height": 460,
+        "width": 420
+      },
+      "id": "d01ea49e-5793-5e67-aee8-4ca2e0aacce3",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "29c6d3d3-bb28-59b7-864c-fec060f352f8",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "26piHJNZfeYD4cXKL"
+        },
+        "customBody": "{\n  \"artistIds\": [\n    \"284882218\"\n  ]\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "f98e9533-dedc-526d-a354-8a32aff222c2",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

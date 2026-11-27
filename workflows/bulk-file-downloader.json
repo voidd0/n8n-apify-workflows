@@ -1,0 +1,80 @@
+{
+  "name": "Bulk File Downloader and Image Downloader: rows from the Apify Actor bulk-file-downloader",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Bulk File Downloader and Image Downloader\n\nBulk file downloader: saves the files of links, web pages, a CSV or Google Sheet, or another actor's dataset: images, video, audio, PDFs, documents, archives.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $2.00 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/bulk-file-downloader",
+        "height": 460,
+        "width": 420
+      },
+      "id": "d4f7549d-5fc3-5426-8e5a-5aeda090f3f4",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "b433d2e7-49a5-58da-bfdb-7fa098f29a09",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "66BenHi7bKOCCg2f5"
+        },
+        "customBody": "{\n  \"pageUrls\": [\n    \"https://en.wikipedia.org/wiki/Hummingbird\"\n  ],\n  \"fileTypes\": [\n    \"image\"\n  ],\n  \"maxFilesPerPage\": 20,\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "26777059-2378-5def-8658-b14bd6a4118e",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Fotocasa Scraper: rows from the Apify Actor fotocasa-scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Fotocasa Scraper\n\nScrape Fotocasa property listings for sale or to rent across Spain: price, price drop, rooms, bathrooms, surface, floor, features, neighbourhood and city, coordinates, photos, agency and publication date.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.77 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/fotocasa-scraper",
+        "height": 460,
+        "width": 420
+      },
+      "id": "6c7448d1-1869-5af4-82fd-89e92a0117ea",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "7112c1c5-c491-59c1-8c7b-fc522745fed9",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "rfH7wAdbbOLQBcycz"
+        },
+        "customBody": "{\n  \"searchUrls\": [\n    \"https://www.fotocasa.es/es/comprar/viviendas/madrid-capital/todas-las-zonas/l\"\n  ],\n  \"channel\": \"buy\",\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "97fbf7b4-f3c9-55d9-bc15-e435f4fab0e2",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

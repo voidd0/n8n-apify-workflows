@@ -1,0 +1,80 @@
+{
+  "name": "DuckDuckGo Search Scraper: rows from the Apify Actor duckduckgo-scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## DuckDuckGo Search Scraper\n\nScrape DuckDuckGo web search results into structured rows: title, URL, snippet, position, and query.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.26 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/duckduckgo-scraper",
+        "height": 460,
+        "width": 420
+      },
+      "id": "00091852-51d5-51fd-9b0c-09f8b92db71a",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "b89761ac-9f72-5de5-9750-8c273c8bb0d7",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "rbm7ZX5IAxHCYyeTI"
+        },
+        "customBody": "{\n  \"queries\": [\n    \"web scraping tools\",\n    \"python tutorial\"\n  ],\n  \"region\": \"us-en\",\n  \"maxPages\": 1,\n  \"safeSearch\": \"moderate\",\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "4dfda3dd-f493-5304-8992-ded763603955",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

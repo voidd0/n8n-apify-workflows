@@ -1,0 +1,80 @@
+{
+  "name": "Time Zone Converter: rows from the Apify Actor time-zone-converter",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Time Zone Converter\n\nConvert a date and time between IANA time zones with exact daylight-saving handling, inspect a zone's offset and transitions, or list a country's zones.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $2.00 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/time-zone-converter",
+        "height": 460,
+        "width": 420
+      },
+      "id": "9ba1ce6b-097f-5a6d-a81d-7b94f1640a39",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "3c760674-4b19-573b-8cf4-59deb709d3ca",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "x1aXgZvczj2ca2hdJ"
+        },
+        "customBody": "{\n  \"op\": \"convert\",\n  \"datetime\": \"2026-03-29T01:30:00\",\n  \"from_tz\": \"Europe/Berlin\",\n  \"to_tz\": \"America/New_York\"\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "9d186e59-cb2e-5498-9600-38a7c63f8845",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

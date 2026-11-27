@@ -1,0 +1,80 @@
+{
+  "name": "Alibaba Supplier Shortlist by Price, MOQ and Trust: rows from the Apify Actor alibaba-supplier-shortlist",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Alibaba Supplier Shortlist by Price, MOQ and Trust\n\nAlibaba supplier shortlist for each product you name: Alibaba.com suppliers ranked and scored on price against the market median, fit to your minimum order, Verified, Trade Assurance, years, rating and units sold, with each one's best offer and the reasons.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $490.00 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/alibaba-supplier-shortlist",
+        "height": 460,
+        "width": 420
+      },
+      "id": "a83392bc-ca73-5734-8938-7706eca3a4ce",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "eebad1bb-ffd7-5422-9fa0-2ddf521c6c77",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "FDnVaUqtovodZaBPd"
+        },
+        "customBody": "{\n  \"searchTerms\": [\n    \"led strip lights\"\n  ],\n  \"targetPrice\": 5,\n  \"targetMOQ\": 50,\n  \"maxPages\": 2,\n  \"shortlistSize\": 10,\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "79c26755-7db2-5fef-8ae1-d055c4470886",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

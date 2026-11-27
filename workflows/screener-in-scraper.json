@@ -1,0 +1,80 @@
+{
+  "name": "Screener.in Stock Fundamentals Scraper: rows from the Apify Actor screener-in-scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Screener.in Stock Fundamentals Scraper\n\nScrape Indian listed company fundamentals from screener.in: market cap, P/E, ROCE, ROE, book value, dividend yield, 52-week high/low, and NSE/BSE codes for any ticker symbol.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $5.97 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/screener-in-scraper",
+        "height": 460,
+        "width": 420
+      },
+      "id": "8127bef0-ae5d-5816-885f-d16c8709407e",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "65e35a24-6a59-5684-9794-e8d1d5884829",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "dXB5D0aPsels2363K"
+        },
+        "customBody": "{\n  \"tickers\": [\n    \"RELIANCE\",\n    \"TCS\",\n    \"INFY\",\n    \"HDFCBANK\",\n    \"ICICIBANK\",\n    \"HINDUNILVR\",\n    \"ITC\",\n    \"SBIN\",\n    \"BAJFINANCE\",\n    \"WIPRO\"\n  ],\n  \"consolidated\": true,\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "1d6ab7f9-5783-5ac5-aa28-d31e0d1199a3",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

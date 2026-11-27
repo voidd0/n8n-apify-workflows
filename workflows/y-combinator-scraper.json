@@ -1,0 +1,80 @@
+{
+  "name": "Y Combinator Company Directory Scraper: rows from the Apify Actor y-combinator-scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Y Combinator Company Directory Scraper\n\nScrape the Y Combinator public company directory: name, batch, status, industries, location, website, one-liner, team size, open job count, and YC profile link.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.26 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/y-combinator-scraper",
+        "height": 460,
+        "width": 420
+      },
+      "id": "0a71f175-e1e9-5d7d-9298-5722f923c1bf",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "9f2e373e-b2b1-5fd8-8da0-6d43bbe382b7",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "cWeHo9tyFvz9fs60m"
+        },
+        "customBody": "{\n  \"companyUrls\": [\n    \"https://www.ycombinator.com/companies/stripe\",\n    \"https://www.ycombinator.com/companies/airbnb\",\n    \"https://www.ycombinator.com/companies/dropbox\",\n    \"https://www.ycombinator.com/companies/reddit\",\n    \"https://www.ycombinator.com/companies/doordash\",\n    \"https://www.ycombinator.com/companies/coinbase\",\n    \"https://www.ycombinator.com/companies/instacart\",\n    \"https://www.ycombinator.com/companies/gitlab\",\n    \"https://www.ycombinator.com/companies/gusto\",\n    \"https://www.ycombinator.com/companies/brex\",\n    \"https://www.ycombinator.com/companies/zapier\",\n    \"https://www.ycombinator.com/companies/razorpay\"\n  ],\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "7aced2ad-9929-5451-bd9d-1e66ff2e83d5",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Convert HTML to PDF (A4, Letter, Legal, A3 and more): rows from the Apify Actor html-to-pdf",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Convert HTML to PDF (A4, Letter, Legal, A3 and more)\n\nTurn an HTML document into a print-ready PDF with page size, margins, orientation and page-numbered header and footer.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $3.40 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/html-to-pdf",
+        "height": 460,
+        "width": 420
+      },
+      "id": "ea189210-275d-55a1-b30b-8f235a98a50e",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "0e98f589-c28f-5634-ab81-a72629618522",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "8GenZCfvgJCCDfXnH"
+        },
+        "customBody": "{\n  \"html\": \"<h1>Invoice #1042</h1><p>Total due: 120.00 USD, payable within 14 days.</p>\"\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "f54de2b7-075a-5a2e-b8cc-3451c072a4c2",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Facebook Ads Library Scraper: rows from the Apify Actor facebook-ads-library-scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Facebook Ads Library Scraper\n\nFacebook ads library scraper for public ads from the Meta Ad Library by keyword, advertiser Page ID or link, in any country, active or inactive: ad text, headline, landing page, images, videos, dates, platforms, and spend and reach ranges where Meta publishes them.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.50 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/facebook-ads-library-scraper",
+        "height": 460,
+        "width": 420
+      },
+      "id": "6e21ef84-10d3-5c77-b284-38008a938a9f",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "9bcaa58a-eee7-5730-a2e8-110239c7ecd9",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "WjAJfZipLFOM7beTM"
+        },
+        "customBody": "{\n  \"searchTerms\": [\n    \"nike\"\n  ],\n  \"country\": \"US\",\n  \"activeStatus\": \"active\",\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "66ec4d67-ee43-5927-b8b5-784b1df7149f",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

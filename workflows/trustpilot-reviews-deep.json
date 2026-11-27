@@ -1,0 +1,80 @@
+{
+  "name": "Trustpilot Reviews Scraper: rows from the Apify Actor trustpilot-reviews-deep",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Trustpilot Reviews Scraper\n\nScrape Trustpilot reviews by business slug: stars, title, text, language, dates, the owner reply when the business answered, and sentiment tags for praise and complaint themes.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.30 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/trustpilot-reviews-deep",
+        "height": 460,
+        "width": 420
+      },
+      "id": "d267e934-6877-56e2-9065-aed55918aad8",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "f4554134-e456-5efd-b372-b54333a00142",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "pQyHZ303tc60ud635"
+        },
+        "customBody": "{\n  \"businesses\": [\n    \"apify.com\"\n  ],\n  \"maxReviewsPerBusiness\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "78163ee2-b01e-568d-8c5b-df2b7422a8b3",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
