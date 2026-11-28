@@ -1,0 +1,80 @@
+{
+  "name": "Google Play App Details Scraper: rows from the Apify Actor google-play-scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Google Play App Details Scraper\n\nGoogle Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.50 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/google-play-scraper",
+        "height": 460,
+        "width": 420
+      },
+      "id": "94d4775a-4cd5-5357-b2c7-4256623bac6c",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "59daf98a-a5d5-58e8-ac61-5d4c5c417e7e",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "OefoIvmIciWsxwdGe"
+        },
+        "customBody": "{\n  \"apps\": [\n    \"com.whatsapp\",\n    \"com.spotify.music\",\n    \"com.duolingo\",\n    \"com.budget.tracker_app\",\n    \"com.google.android.apps.maps\"\n  ],\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "2c68e0e1-3f3b-584d-b7c3-edd004e68ad0",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
