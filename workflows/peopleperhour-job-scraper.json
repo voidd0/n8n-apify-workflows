@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## PeoplePerHour Job Scraper\n\nPeoplePerHour job scraper for freelance job listings from category pages: title, description, budget, currency, project type, category, proposal count, posted date, expiry date and job URL.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.85 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/peopleperhour-job-scraper",
+        "content": "## PeoplePerHour Job Scraper\n\nPeoplePerHour job scraper for freelance job listings from category pages, or the jobs that hold your search words: title, description, budget, currency, project type, category, proposal count, posted date, expiry date and job URL.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.85 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/peopleperhour-job-scraper",
         "height": 460,
         "width": 420
       },
