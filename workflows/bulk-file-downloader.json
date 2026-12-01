@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "66BenHi7bKOCCg2f5"
         },
-        "customBody": "{\n  \"pageUrls\": [\n    \"https://en.wikipedia.org/wiki/Hummingbird\"\n  ],\n  \"fileTypes\": [\n    \"image\"\n  ],\n  \"maxFilesPerPage\": 20,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"pageUrls\": [\n    \"https://en.wikipedia.org/wiki/Hummingbird\"\n  ],\n  \"fileTypes\": [\n    \"image\"\n  ],\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "26777059-2378-5def-8658-b14bd6a4118e",
