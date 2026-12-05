@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "aoEfQSGlvbi9UiSAm"
         },
-        "customBody": "{\n  \"keyword\": \"software engineer\",\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"workplaceType\": \"Any\",\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "c43cfe1e-0d67-5b39-9f2d-7d2faf1b02f4",

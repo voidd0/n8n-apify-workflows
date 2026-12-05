@@ -1,0 +1,80 @@
+{
+  "name": "Image to Text OCR: rows from the Apify Actor image-to-text-ocr",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Image to Text OCR\n\nImage to text OCR for photos, screenshots, receipts, signs and scanned pages: the text of each image with its confidence and size, and every word with its box when asked.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $4.90 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/image-to-text-ocr",
+        "height": 460,
+        "width": 420
+      },
+      "id": "1054c9ab-8e00-5936-bea8-aaab8efbacff",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "4578067d-a605-55fc-93a7-6570cb060572",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "MesqgZSBVHANNPyrU"
+        },
+        "customBody": "{\n  \"imageUrls\": [\n    \"https://upload.wikimedia.org/wikipedia/commons/f/f4/LibreOffice_7.2.4.1_Writer_screenshot.png\",\n    \"https://upload.wikimedia.org/wikipedia/commons/2/2e/British_Library_business_card.jpg\",\n    \"https://upload.wikimedia.org/wikipedia/commons/c/c6/2_pages_of_New_England_Primer%2C_1773%2C_with_illus._of_letters_G_through_S%3B_illus._and_text_have_been_hand_colored._LCCN2002708440.jpg\"\n  ],\n  \"maxItems\": 3\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "7d0fecb2-0756-5238-b94b-3c527f718d33",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
