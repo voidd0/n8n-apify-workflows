@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Rightmove Scraper\n\nScrape Rightmove property listings for sale or to rent across the UK: price, address, bedrooms, bathrooms, property type, estate agent branch, added or reduced date, coordinates, photo and link.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.00 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/rightmove-scraper",
+        "content": "## Rightmove Scraper\n\nRightmove scraper for property listings for sale or to rent across the UK: price, address, bedrooms, bathrooms, property type, estate agent branch, added or reduced date, coordinates, photo and link.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.00 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/rightmove-scraper",
         "height": 460,
         "width": 420
       },
