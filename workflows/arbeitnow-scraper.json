@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "EWSFhlSPDXGHq0wJ5"
         },
-        "customBody": "{\n  \"keywords\": [\n    \"python\"\n  ],\n  \"postedWithinDays\": 7,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"searchTerms\": [\n    \"python\"\n  ],\n  \"postedInLastDays\": 7,\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "09c9557f-5bad-5f42-a5ed-eb4fd78a35d1",

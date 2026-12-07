@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Google Maps Scraper\n\nGoogle Maps scraper for business listings by search and place: name, category, address, coordinates, rating, review count, phone, website, opening hours, closed status, place ID and Maps link.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.50 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/google-maps-scraper",
+        "content": "## Google Maps Scraper\n\nGoogle Maps scraper for business listings by keyword and city, Maps links or Place IDs: category, address, phone, website, opening hours, rating, review count, coordinates and place ID.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $2.50 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/google-maps-scraper",
         "height": 460,
         "width": 420
       },
