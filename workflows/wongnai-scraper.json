@@ -1,0 +1,80 @@
+{
+  "name": "Wongnai Scraper: rows from the Apify Actor wongnai-scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Wongnai Scraper\n\nWongnai scraper for Thailand: restaurants, cafes, spas, hotels and shops by keyword and place, with rating, review and rating counts, price range, categories, district, province, hours and ranking, or the reviews of each business with rating, date and text.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $2.99 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/wongnai-scraper",
+        "height": 460,
+        "width": 420
+      },
+      "id": "89cf7420-dc04-56d9-808d-1a3406cb9125",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "409e5caa-601d-5b91-86eb-a48f0a64f70d",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "H6Nnb6gBGLYepgAW7"
+        },
+        "customBody": "{\n  \"keywords\": [\n    \"sushi\"\n  ],\n  \"locations\": [\n    \"Chiang Mai\"\n  ],\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "82b516fe-65e9-5958-b0f6-f4a151cf5982",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
