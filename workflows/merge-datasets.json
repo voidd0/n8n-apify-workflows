@@ -1,0 +1,80 @@
+{
+  "name": "Merge and Dedupe Datasets: rows from the Apify Actor merge-datasets",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Merge and Dedupe Datasets\n\nMerge datasets from Apify, plus JSON and CSV file links, into one and remove duplicates by chosen fields or the whole row.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.40 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/merge-datasets",
+        "height": 460,
+        "width": 420
+      },
+      "id": "ee302a2e-4823-5902-b698-c01a490a7e34",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "f91622af-eb95-5c48-a6e1-1196408e0515",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "BYSWr5R1Lt8qry9wu"
+        },
+        "customBody": "{\n  \"fileUrls\": [\n    \"https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/rates_of_exchange?format=csv&filter=record_date:eq:2024-12-31&fields=record_date,country_currency_desc,exchange_rate&sort=country_currency_desc&page[size]=300\",\n    \"https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/rates_of_exchange?format=json&filter=record_date:eq:2025-03-31&fields=record_date,country_currency_desc,exchange_rate&sort=country_currency_desc&page[size]=300\"\n  ],\n  \"samplePerSource\": 500,\n  \"dedupeFields\": [\n    \"country_currency_desc\"\n  ],\n  \"keep\": \"last\",\n  \"selectFields\": [\n    \"country_currency_desc\",\n    \"exchange_rate\",\n    \"record_date\"\n  ],\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "bec5b789-2da6-5e9a-8902-5483a3e9989b",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
