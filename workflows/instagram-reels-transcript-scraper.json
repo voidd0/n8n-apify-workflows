@@ -1,0 +1,80 @@
+{
+  "name": "Instagram Reels Transcript Scraper: rows from the Apify Actor instagram-reels-transcript-scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Instagram Reels Transcript Scraper\n\nInstagram reels transcript scraper: speech to text for public reels and video posts by link, or the latest videos of an account, without login.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $43.09 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/instagram-reels-transcript-scraper",
+        "height": 460,
+        "width": 420
+      },
+      "id": "5800fed8-eb5d-5fb0-96f6-fc6355605944",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "9cd650f6-a96d-5b02-b0d4-acbf919ec35d",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "h0bUybTDTkJExdLr6"
+        },
+        "customBody": "{\n  \"reelUrls\": [\n    \"https://www.instagram.com/reel/Dg5XjFpR_aj/\",\n    \"https://www.instagram.com/reel/Dg6WScCy448/\"\n  ],\n  \"maxItems\": 2\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "10f88f75-5ae3-522f-885e-ac533f0ac9b5",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
