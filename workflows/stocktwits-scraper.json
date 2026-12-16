@@ -1,0 +1,80 @@
+{
+  "name": "Stocktwits Scraper: rows from the Apify Actor stocktwits-scraper",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Stocktwits Scraper\n\nStocktwits scraper for stock and crypto messages with the Bullish or Bearish label, likes, replies, cashtags, price at post and price targets, plus trending symbols with rank, trend summary, market cap, P/E, EPS, beta and sector.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.77 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/stocktwits-scraper",
+        "height": 460,
+        "width": 420
+      },
+      "id": "912ffb0b-d493-5cff-86e4-1c34715c79f9",
+      "name": "About this workflow",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -520,
+        -220
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "db03a454-e049-56b9-94ed-0627296c4046",
+      "name": "When clicking Test workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "Actors",
+        "operation": "Run actor and get dataset",
+        "actorSource": "store",
+        "actorId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "nS26UB4fSsONii1bD"
+        },
+        "customBody": "{\n  \"mode\": \"symbol\",\n  \"symbols\": [\n    \"AAPL\",\n    \"TSLA\",\n    \"BTC.X\"\n  ],\n  \"maxItems\": 20\n}",
+        "maxTotalChargeUsd": 1
+      },
+      "id": "3dfc1906-7e8f-53b4-9c24-7f0a387d0e42",
+      "name": "Run actor and get dataset",
+      "type": "@apify/n8n-nodes-apify.apify",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "credentials": {
+        "apifyApi": {
+          "id": "",
+          "name": "Apify account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Test workflow": {
+      "main": [
+        [
+          {
+            "node": "Run actor and get dataset",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
