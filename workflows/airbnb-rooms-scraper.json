@@ -1,9 +1,9 @@
 {
-  "name": "Airbnb Rooms Scraper: rows from the Apify Actor airbnb-rooms-scraper",
+  "name": "Airbnb Scraper: rows from the Apify Actor airbnb-rooms-scraper",
   "nodes": [
     {
       "parameters": {
-        "content": "## Airbnb Rooms Scraper\n\nAirbnb rooms scraper: paste listing links or IDs and get one row each with type, guests, beds by room, every amenity, house rules, rating with its six parts, review topics, coordinates and all photos.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.70 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/airbnb-rooms-scraper",
+        "content": "## Airbnb Scraper\n\nAirbnb rooms scraper: paste listing links or IDs and get one row each with type, guests, beds by room, every amenity, house rules, rating with its six parts, review topics, coordinates and all photos.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.70 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/airbnb-rooms-scraper",
         "height": 460,
         "width": 420
       },
