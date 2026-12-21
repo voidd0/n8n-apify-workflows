@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "olRMdECdRfstIbTpj"
         },
-        "customBody": "{\n  \"keywords\": [\n    \"Python\",\n    \"DevOps\"\n  ],\n  \"contracts\": [\n    \"contractor\"\n  ],\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"searchTerms\": [\n    \"Python\",\n    \"DevOps\"\n  ],\n  \"contracts\": [\n    \"contractor\"\n  ],\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "bffbc2be-c896-536c-aaf4-aea23ba19b94",
