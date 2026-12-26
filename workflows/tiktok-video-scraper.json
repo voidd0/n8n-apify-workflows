@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## TikTok Video Scraper\n\nTikTok video scraper for links of public videos and photo posts, or the latest videos of an account, without login or cookies: views, likes, comments, shares, saves, caption, hashtags, sound, length, commercial content label and engagement rate.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.00 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/tiktok-video-scraper",
+        "content": "## TikTok Video Scraper\n\nTikTok video scraper for links of public videos and photo posts, or the latest videos of an account, without login or cookies: views, likes, comments, shares, saves, caption, hashtags, sound, length, commercial content label and engagement rate.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.50 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/tiktok-video-scraper",
         "height": 460,
         "width": 420
       },
