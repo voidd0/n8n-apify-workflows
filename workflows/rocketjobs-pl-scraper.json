@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "DSr1H1FOD8G9u0AJd"
         },
-        "customBody": "{\n  \"startUrls\": [\n    \"https://rocketjobs.pl/oferty-pracy/wszystkie-lokalizacje/sales\"\n  ],\n  \"maxPages\": 1,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"startUrls\": [\n    \"https://rocketjobs.pl/oferty-pracy/wszystkie-lokalizacje/sales\"\n  ],\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "86b8435d-047a-55da-8751-3e86b8e4c594",

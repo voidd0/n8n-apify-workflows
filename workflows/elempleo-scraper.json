@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "G6uVA8L2tai14jecI"
         },
-        "customBody": "{\n  \"keywords\": [\n    \"contador\"\n  ],\n  \"location\": \"Bogotá\",\n  \"includeDetails\": false,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"keywords\": [\n    \"contador\"\n  ],\n  \"location\": \"Bogotá\",\n  \"includeDetails\": true,\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "3ef5592d-cc9d-523b-87bd-54333855ccff",

@@ -1,9 +1,9 @@
 {
-  "name": "Hiring.Cafe Jobs Scraper: rows from the Apify Actor hiring-cafe-scraper",
+  "name": "Hiring.Cafe Scraper: rows from the Apify Actor hiring-cafe-scraper",
   "nodes": [
     {
       "parameters": {
-        "content": "## Hiring.Cafe Jobs Scraper\n\nHiring Cafe scraper for job listings from Hiring.Cafe: title, company, location, workplace type, seniority, job category, technical tools, requirements summary, visa sponsorship, and apply link.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.00 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/hiring-cafe-scraper",
+        "content": "## Hiring.Cafe Scraper\n\nHiring Cafe scraper for job listings from Hiring.Cafe: title, company, location, workplace type, seniority, job category, technical tools, requirements summary, visa sponsorship, and apply link.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.00 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/hiring-cafe-scraper",
         "height": 460,
         "width": 420
       },
