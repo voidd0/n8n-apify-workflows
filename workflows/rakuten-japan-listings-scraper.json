@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "c6BIGI9O1pZmM3lbV"
         },
-        "customBody": "{\n  \"keywords\": [\n    \"カメラ\"\n  ],\n  \"maxPages\": 1,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"keywords\": [\n    \"カメラ\"\n  ],\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "6233782b-1b83-562d-9c44-3fa06f6e7967",

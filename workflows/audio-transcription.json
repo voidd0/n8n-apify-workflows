@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "UhD5lVg0o3FDVvi6d"
         },
-        "customBody": "{\n  \"mediaUrls\": [\n    \"https://upload.wikimedia.org/wikipedia/commons/5/50/Jfk_rice_university_we_choose_to_go_to_the_moon.ogg\"\n  ],\n  \"maxMinutesPerFile\": 8,\n  \"maxItems\": 1\n}",
+        "customBody": "{\n  \"mediaUrls\": [\n    \"https://upload.wikimedia.org/wikipedia/commons/5/50/Jfk_rice_university_we_choose_to_go_to_the_moon.ogg\"\n  ],\n  \"maxMinutesPerFile\": 8,\n  \"maxItems\": 100\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "8db6a7c8-e9a3-5d1d-965a-4a9f388e7ab3",

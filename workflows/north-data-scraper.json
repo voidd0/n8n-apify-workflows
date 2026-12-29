@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "KPMGasD48mJwRw7ZD"
         },
-        "customBody": "{\n  \"companyUrls\": [\n    \"https://www.northdata.com/BMW-AG,+M%C3%BCnchen/HRB+42243\",\n    \"https://www.northdata.com/Volkswagen+AG,+Wolfsburg/HRB+100484\",\n    \"https://www.northdata.com/Siemens+AG,+M%C3%BCnchen/HRB+6684\",\n    \"https://www.northdata.com/Deutsche+Telekom+AG,+Bonn/HRB+6794\",\n    \"https://www.northdata.com/BASF+SE,+Ludwigshafen+am+Rhein/HRB+6729\",\n    \"https://www.northdata.com/Bayer+AG,+Leverkusen/HRB+48248\",\n    \"https://www.northdata.com/Allianz+SE,+M%C3%BCnchen/HRB+164232\",\n    \"https://www.northdata.com/SAP+SE,+Walldorf/HRB+755676\",\n    \"https://www.northdata.com/Mercedes-Benz+Group+AG,+Stuttgart/HRB+19360\",\n    \"https://www.northdata.com/Deutsche+Bank+AG,+Frankfurt+am+Main/HRB+30000\"\n  ],\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"companyUrls\": [\n    \"https://www.northdata.com/BMW-AG,+M%C3%BCnchen/HRB+42243\",\n    \"https://www.northdata.com/Volkswagen+AG,+Wolfsburg/HRB+100484\",\n    \"https://www.northdata.com/Siemens+AG,+M%C3%BCnchen/HRB+6684\",\n    \"https://www.northdata.com/Deutsche+Telekom+AG,+Bonn/HRB+6794\",\n    \"https://www.northdata.com/BASF+SE,+Ludwigshafen+am+Rhein/HRB+6729\",\n    \"https://www.northdata.com/Bayer+AG,+Leverkusen/HRB+48248\",\n    \"https://www.northdata.com/Allianz+SE,+M%C3%BCnchen/HRB+164232\",\n    \"https://www.northdata.com/SAP+SE,+Walldorf/HRB+755676\",\n    \"https://www.northdata.com/Mercedes-Benz+Group+AG,+Stuttgart/HRB+19360\",\n    \"https://www.northdata.com/Deutsche+Bank+AG,+Frankfurt+am+Main/HRB+30000\"\n  ],\n  \"maxItems\": 100\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "ab5b6237-d089-5b09-9a6d-9b94c53f155f",

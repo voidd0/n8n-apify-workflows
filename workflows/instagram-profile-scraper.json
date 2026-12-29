@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "VaZMhAk75JRqMyWAJ"
         },
-        "customBody": "{\n  \"usernames\": [\n    \"@natgeo\",\n    \"@adidas\",\n    \"@lego\"\n  ],\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"usernames\": [\n    \"@natgeo\",\n    \"@adidas\",\n    \"@lego\"\n  ],\n  \"maxItems\": 1000\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "91618e0f-6a63-5875-93d2-8be62b1f0bc7",

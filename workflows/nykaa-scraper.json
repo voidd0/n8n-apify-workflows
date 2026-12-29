@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "pOvE6MFauEm2ZRS9G"
         },
-        "customBody": "{\n  \"categoryUrls\": [\n    \"https://www.nykaa.com/makeup/eyes/c/14\"\n  ],\n  \"maxPages\": 1,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"categoryUrls\": [\n    \"https://www.nykaa.com/makeup/eyes/c/14\"\n  ],\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "6284e7b8-998f-59bf-8cf5-e4dcb905d757",

@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "MesqgZSBVHANNPyrU"
         },
-        "customBody": "{\n  \"imageUrls\": [\n    \"https://upload.wikimedia.org/wikipedia/commons/f/f4/LibreOffice_7.2.4.1_Writer_screenshot.png\",\n    \"https://upload.wikimedia.org/wikipedia/commons/2/2e/British_Library_business_card.jpg\",\n    \"https://upload.wikimedia.org/wikipedia/commons/c/c6/2_pages_of_New_England_Primer%2C_1773%2C_with_illus._of_letters_G_through_S%3B_illus._and_text_have_been_hand_colored._LCCN2002708440.jpg\"\n  ],\n  \"maxItems\": 3\n}",
+        "customBody": "{\n  \"imageUrls\": [\n    \"https://upload.wikimedia.org/wikipedia/commons/f/f4/LibreOffice_7.2.4.1_Writer_screenshot.png\",\n    \"https://upload.wikimedia.org/wikipedia/commons/2/2e/British_Library_business_card.jpg\",\n    \"https://upload.wikimedia.org/wikipedia/commons/c/c6/2_pages_of_New_England_Primer%2C_1773%2C_with_illus._of_letters_G_through_S%3B_illus._and_text_have_been_hand_colored._LCCN2002708440.jpg\"\n  ],\n  \"maxItems\": 100\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "7d0fecb2-0756-5238-b94b-3c527f718d33",

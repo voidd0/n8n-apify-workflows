@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "hmifZh5pW9GOmHU1Q"
         },
-        "customBody": "{\n  \"startUrls\": [\n    \"https://www.python.org/\",\n    \"https://docs.python.org/3/\",\n    \"https://www.joelonsoftware.com/\"\n  ],\n  \"maxPagesPerSite\": 5,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"startUrls\": [\n    \"https://www.python.org/\",\n    \"https://docs.python.org/3/\",\n    \"https://www.joelonsoftware.com/\"\n  ],\n  \"maxPagesPerSite\": 5,\n  \"maxItems\": 100\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "fcdca6ba-6099-54b1-8ac5-2d38cdb4e2eb",

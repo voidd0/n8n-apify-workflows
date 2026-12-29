@@ -1,9 +1,9 @@
 {
-  "name": "Google Play Scraper: rows from the Apify Actor google-play-scraper",
+  "name": "Google Play App Details Scraper: rows from the Apify Actor google-play-scraper",
   "nodes": [
     {
       "parameters": {
-        "content": "## Google Play Scraper\n\nGoogle Play scraper for app details: title, developer, rating, ratings count, installs, price, genre, content rating, last update, version and icon for any list of package names or Play Store links.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.13 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/google-play-scraper",
+        "content": "## Google Play App Details Scraper\n\nGoogle Play scraper for app details by package name, link, search word or developer: rating, star counts, exact installs, price, genre, chart place, last update, full description, screenshots, similar apps and up to 20 reviews of each app.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $0.50 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/google-play-scraper",
         "height": 460,
         "width": 420
       },
@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "OefoIvmIciWsxwdGe"
         },
-        "customBody": "{\n  \"apps\": [\n    \"com.whatsapp\",\n    \"com.spotify.music\",\n    \"com.duolingo\",\n    \"com.budget.tracker_app\",\n    \"com.google.android.apps.maps\"\n  ],\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"apps\": [\n    \"com.whatsapp\",\n    \"com.spotify.music\",\n    \"com.duolingo\",\n    \"com.budget.tracker_app\",\n    \"com.google.android.apps.maps\"\n  ],\n  \"reviewsPerApp\": 5,\n  \"maxItems\": 1000\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "2c68e0e1-3f3b-584d-b7c3-edd004e68ad0",

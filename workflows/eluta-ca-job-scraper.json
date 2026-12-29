@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "ktdukVywnas1bPhKW"
         },
-        "customBody": "{\n  \"keyword\": \"software developer\",\n  \"location\": \"Toronto ON\",\n  \"maxPages\": 2,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"keyword\": \"software developer\",\n  \"location\": \"Toronto ON\",\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "e4ddee4f-7950-51a7-a144-01effa90389d",

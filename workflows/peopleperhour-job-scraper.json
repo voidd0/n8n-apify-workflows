@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "fdHLx1h2OvwTMnHbL"
         },
-        "customBody": "{\n  \"categorySlugs\": [\n    \"technology\"\n  ],\n  \"maxPages\": 1,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"categorySlugs\": [\n    \"technology\"\n  ],\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "af0f2b3d-a3d6-5c25-aad4-967c58ee1b0d",

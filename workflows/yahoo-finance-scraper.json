@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "WlnwjsFdOtAdit7Q8"
         },
-        "customBody": "{\n  \"tickers\": [\n    \"AAPL\",\n    \"MSFT\",\n    \"NVDA\",\n    \"AMZN\",\n    \"GOOGL\",\n    \"META\",\n    \"TSLA\",\n    \"SPY\",\n    \"QQQ\",\n    \"^GSPC\",\n    \"BTC-USD\",\n    \"EURUSD=X\"\n  ],\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"tickers\": [\n    \"AAPL\",\n    \"MSFT\",\n    \"NVDA\",\n    \"AMZN\",\n    \"GOOGL\",\n    \"META\",\n    \"TSLA\",\n    \"SPY\",\n    \"QQQ\",\n    \"^GSPC\",\n    \"BTC-USD\",\n    \"EURUSD=X\"\n  ],\n  \"maxItems\": 100\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "c1fbf5db-154d-5f34-a42a-9286f8454080",

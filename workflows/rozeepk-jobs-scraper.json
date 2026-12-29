@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "nd1zXb4pDUm2ykjEB"
         },
-        "customBody": "{\n  \"keywords\": [\n    \"developer\"\n  ],\n  \"city\": \"\",\n  \"maxPages\": 1,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"keywords\": [\n    \"developer\"\n  ],\n  \"city\": \"\",\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "93e9b8f1-b649-5951-97bf-a16f85052d29",

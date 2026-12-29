@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Remote Jobs Scraper\n\nRemote jobs scraper: search 9,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK, We Work Remotely, Jobicy, Working Nomads and Arbeitnow at once.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.90 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/remote-jobs-scraper",
+        "content": "## Remote Jobs Scraper\n\nRemote jobs scraper: search 9,000 company career sites (Greenhouse, Lever, Ashby, Workable) and Remote OK, We Work Remotely, Jobicy, Working Nomads, Arbeitnow and Built In at once.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.70 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/remote-jobs-scraper",
         "height": 460,
         "width": 420
       },
@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "q0nD6U355BVTwd0SC"
         },
-        "customBody": "{\n  \"keywords\": [\n    \"engineer\",\n    \"developer\"\n  ],\n  \"postedWithin\": \"30days\",\n  \"maxItems\": 20,\n  \"maxJobsPerBoard\": 5\n}",
+        "customBody": "{\n  \"keywords\": [\n    \"engineer\",\n    \"developer\"\n  ],\n  \"postedWithin\": \"30days\",\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "c58f31e8-7d37-58e9-afed-1b3c9a98cb80",

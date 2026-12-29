@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "bvwDmbBNayAT2o8KJ"
         },
-        "customBody": "{\n  \"listingUrls\": [\n    \"https://www.talabat.com/uae/restaurants\"\n  ],\n  \"maxPages\": 1,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"listingUrls\": [\n    \"https://www.talabat.com/uae/restaurants\"\n  ],\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "c7d60a6a-c096-575f-b73b-bdb1290381f2",

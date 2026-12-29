@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "dXB5D0aPsels2363K"
         },
-        "customBody": "{\n  \"tickers\": [\n    \"RELIANCE\",\n    \"TCS\",\n    \"INFY\",\n    \"HDFCBANK\",\n    \"ICICIBANK\",\n    \"HINDUNILVR\",\n    \"ITC\",\n    \"SBIN\",\n    \"BAJFINANCE\",\n    \"WIPRO\"\n  ],\n  \"consolidated\": true,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"tickers\": [\n    \"RELIANCE\",\n    \"TCS\",\n    \"INFY\",\n    \"HDFCBANK\",\n    \"ICICIBANK\",\n    \"HINDUNILVR\",\n    \"ITC\",\n    \"SBIN\",\n    \"BAJFINANCE\",\n    \"WIPRO\"\n  ],\n  \"consolidated\": true,\n  \"maxItems\": 100\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "1d6ab7f9-5783-5ac5-aa28-d31e0d1199a3",

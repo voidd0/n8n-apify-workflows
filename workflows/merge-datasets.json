@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "BYSWr5R1Lt8qry9wu"
         },
-        "customBody": "{\n  \"fileUrls\": [\n    \"https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/rates_of_exchange?format=csv&filter=record_date:eq:2024-12-31&fields=record_date,country_currency_desc,exchange_rate&sort=country_currency_desc&page[size]=300\",\n    \"https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/rates_of_exchange?format=json&filter=record_date:eq:2025-03-31&fields=record_date,country_currency_desc,exchange_rate&sort=country_currency_desc&page[size]=300\"\n  ],\n  \"samplePerSource\": 500,\n  \"dedupeFields\": [\n    \"country_currency_desc\"\n  ],\n  \"keep\": \"last\",\n  \"selectFields\": [\n    \"country_currency_desc\",\n    \"exchange_rate\",\n    \"record_date\"\n  ],\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"fileUrls\": [\n    \"https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/rates_of_exchange?format=csv&filter=record_date:eq:2024-12-31&fields=record_date,country_currency_desc,exchange_rate&sort=country_currency_desc&page[size]=300\",\n    \"https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/rates_of_exchange?format=json&filter=record_date:eq:2025-03-31&fields=record_date,country_currency_desc,exchange_rate&sort=country_currency_desc&page[size]=300\"\n  ],\n  \"samplePerSource\": 500,\n  \"dedupeFields\": [\n    \"country_currency_desc\"\n  ],\n  \"keep\": \"last\",\n  \"selectFields\": [\n    \"country_currency_desc\",\n    \"exchange_rate\",\n    \"record_date\"\n  ],\n  \"maxItems\": 1000\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "bec5b789-2da6-5e9a-8902-5483a3e9989b",

@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "67icMIjaQg1qCEuEY"
         },
-        "customBody": "{\n  \"primaryKeyword\": \"Python\",\n  \"maxPages\": 1,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"primaryKeyword\": \"Python\",\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "6c3d20dd-69a5-59cb-ae31-5c18701a1661",

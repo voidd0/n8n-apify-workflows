@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "P1pGCL7KiDKbeQ1M8"
         },
-        "customBody": "{\n  \"usernames\": [\n    \"realDonaldTrump\"\n  ],\n  \"maxPostsPerUser\": 20,\n  \"excludeReblogs\": false,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"usernames\": [\n    \"realDonaldTrump\"\n  ],\n  \"excludeReblogs\": false,\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "f2cc907b-8189-5fad-9827-84e5741cce60",

@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "CMc3sEEN5jGZ05UaJ"
         },
-        "customBody": "{\n  \"keywords\": [\n    \"software developer\",\n    \"nurse\"\n  ],\n  \"location\": \"\",\n  \"maxPages\": 1,\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"keywords\": [\n    \"software developer\",\n    \"nurse\"\n  ],\n  \"location\": \"\",\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "b9aa910b-a771-5bf5-8c1e-986f2c3d62aa",
