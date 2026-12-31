@@ -1,9 +1,9 @@
 {
-  "name": "Royal Caribbean Ships Scraper: rows from the Apify Actor royal-caribbean-scraper",
+  "name": "Royal Caribbean Scraper: rows from the Apify Actor royal-caribbean-scraper",
   "nodes": [
     {
       "parameters": {
-        "content": "## Royal Caribbean Ships Scraper\n\nScrape the Royal Caribbean fleet directory: every cruise ship with its class, name, description, image, and direct link.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.16 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/royal-caribbean-scraper",
+        "content": "## Royal Caribbean Scraper\n\nRoyal Caribbean scraper for cruises and cabin prices: every sailing of Royal Caribbean and Celebrity Cruises with ship, dates, nights, ports with times, interior, ocean view, balcony and suite price, price before discount and taxes.\n\n### Setup\n\n1. Open the Apify node and add an Apify credential (your API token from Apify Console, Settings, Integrations).\n2. Keep the input JSON in the node: it is a working example. Change it to your own values later.\n3. Click Test workflow. Each result comes out of the Apify node as one item, ready for Google Sheets, Airtable, a database or a webhook.\n\nPrice: $1.16 per 1,000 results. This workflow caps a run at $1 (Maximum Cost per Run in the Apify node).\n\nActor page: https://apify.com/v0iddo/royal-caribbean-scraper",
         "height": 460,
         "width": 420
       },
@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "KZfNnlU3sIJha4BQG"
         },
-        "customBody": "{\n  \"shipClasses\": [],\n  \"maxItems\": 20\n}",
+        "customBody": "{\n  \"cruiseLines\": [\n    \"royal_caribbean\"\n  ],\n  \"destinations\": [\n    \"Caribbean\"\n  ],\n  \"country\": \"USA\",\n  \"maxItems\": 20\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "4de87f53-8c16-514b-8601-8627a1e3d79b",
