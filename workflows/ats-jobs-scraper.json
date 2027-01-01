@@ -37,7 +37,7 @@
           "mode": "id",
           "value": "NfJP5tZBKbIU7f75w"
         },
-        "customBody": "{\n  \"titleKeywords\": [\n    \"data engineer\"\n  ],\n  \"includeDescription\": true,\n  \"maxItems\": 50\n}",
+        "customBody": "{\n  \"titleKeywords\": [\n    \"software engineer\"\n  ],\n  \"postedWithinDays\": 7,\n  \"ats\": [\n    \"greenhouse\",\n    \"lever\",\n    \"ashby\"\n  ],\n  \"includeDescription\": true,\n  \"maxItems\": 50\n}",
         "maxTotalChargeUsd": 1
       },
       "id": "813284f1-d5d8-564f-aba8-18119ea8d807",
